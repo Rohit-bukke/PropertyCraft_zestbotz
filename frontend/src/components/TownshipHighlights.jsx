@@ -20,28 +20,28 @@ export default function TownshipHighlights({ onOpenSiteVisit }) {
       tagline: "Signature Ultra-Luxury Living",
       description: "Home to Wave Veridia and premium bespoke plots. Features an Olympic-sized swimming pool, dedicated banquet greens, and the prestigious 30,000 sq.ft. Oakwood Clubhouse.",
       highlights: ["30,000 sq.ft. Club Oakwood", "Broad 45-Meter Boulevards", "Adjacent to Central Lake Park", "Underground Gas & Fiber"],
-      image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
+      image: "/images/luxury-villa.webp"
     },
     greenwood: {
       title: "Greenwood Enclave & Eligo",
       tagline: "Mid-Rise Smart Living & Green Corridors",
       description: "Surrounded by 50+ acres of continuous thematic park systems. Home to Wave Eligo and high-efficiency smart 3 BHK apartments with 7-ft deep balconies.",
       highlights: ["50+ Acres Green Parks", "Biometric Building Access", "Dedicated EV Bays", "Zero Carbon Footprint"],
-      image: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80"
+      image: "/images/luxury-apartments.jpg"
     },
     galleria: {
       title: "Wave Galleria & Commercial District",
       tagline: "Retail, High-Street Banking & Dining Hub",
       description: "The primary commercial nucleus of Wave City housing banks, gourmet retail, medical centers, and the official PropertyKraft client advisory lounge at SF-102.",
       highlights: ["High Street Retail Suites", "24/7 ATM & Banking Spine", "Multi-Level Parking", "PropertyKraft Advisory SF-102"],
-      image: "https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=1200&q=80"
+      image: "/images/commercial-retail.jpg"
     },
     kingwood: {
       title: "Kingwood & Palmwood Enclaves",
       tagline: "Freehold Residential Villa Plots",
       description: "Direct registry-ready residential plots ranging from 135 to 404 sq. yards. Immediate possession available with full municipal utility hookups.",
       highlights: ["Immediate Registry & Mutation", "Gated Security Checkposts", "100% Underground Cables", "Wide Tree-Lined Roads"],
-      image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80"
+      image: "/images/residential-plots.jpg"
     }
   };
 

@@ -84,23 +84,23 @@ export default function Testimonials({ testimonials = [] }) {
                     fontStyle: "italic",
                     marginBottom: "1.25rem"
                   }}>
-                    "{t.review}"
+                    "{t.review || t.text}"
                   </p>
                 </div>
 
                 <div style={{ display: "flex", alignItems: "center", gap: "0.75rem", paddingTop: "0.85rem", borderTop: "1px solid #F1F5F9" }}>
                   <img
                     src={t.avatar}
-                    alt={t.author}
+                    alt={t.author || t.name}
                     style={{ width: "42px", height: "42px", borderRadius: "50%", objectFit: "cover", border: "2px solid #E2E8F0" }}
                   />
                   <div>
                     <div style={{ fontWeight: 700, color: "#0F172A", fontSize: "0.92rem", display: "flex", alignItems: "center", gap: "0.35rem" }}>
-                      <span>{t.author}</span>
+                      <span>{t.author || t.name}</span>
                       <CheckCircle2 size={14} color="#16A34A" />
                     </div>
                     <div style={{ fontSize: "0.76rem", color: "#64748B" }}>
-                      {t.role} • <span style={{ color: "var(--gold-primary)", fontWeight: 600 }}>{t.property_purchased}</span>
+                      {t.role} • <span style={{ color: "var(--gold-primary)", fontWeight: 600 }}>{t.property_purchased || t.property_bought}</span>
                     </div>
                   </div>
                 </div>

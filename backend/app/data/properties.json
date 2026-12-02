@@ -23,12 +23,11 @@
     "is_featured": true,
     "is_hot_deal": false,
     "badge": "Signature Luxury",
-    "hero_image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1600&q=80",
+    "hero_image": "/images/luxury-villa.webp",
     "gallery": [
-      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1200&q=80"
+      "/images/luxury-villa.webp",
+      "/images/luxury-apartments.jpg",
+      "/images/residential-plots.jpg"
     ],
     "description": "Wave Veridia sets a benchmark in elite suburban living within Wave City. Designed by world-renowned master architects Palafox Associates, Veridia features exclusive 4 BHK Low-Rise Residences (G+4 with individual lifts) and colossal 5 BHK duplex Skyvillas with double-height ceiling living rooms and private panoramic terraces. Residents enjoy exclusive privileged access to the lavish 30,000 sq.ft. Oakwood Clubhouse.",
     "key_highlights": [
@@ -102,11 +101,10 @@
     "is_featured": true,
     "is_hot_deal": true,
     "badge": "Best Seller 2026",
-    "hero_image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1600&q=80",
+    "hero_image": "/images/luxury-apartments.jpg",
     "gallery": [
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80"
+      "/images/luxury-apartments.jpg",
+      "/images/luxury-villa.webp"
     ],
     "description": "Wave Eligo is a premier mid-rise enclave crafted for upwardly mobile urban families who demand both nature and digital convenience. Located within Greenwood Enclave right alongside Wave City's central boulevard, Eligo offers meticulously planned 3 BHK apartments with wide wrap-around balconies, intelligent access locks, semi-modular kitchens, and unhindered podium garden views.",
     "key_highlights": [
@@ -170,11 +168,10 @@
     "is_featured": true,
     "is_hot_deal": false,
     "badge": "100% Ready (OC Recd)",
-    "hero_image": "https://images.unsplash.com/photo-1574362848149-11496d93a7c7?auto=format&fit=crop&w=1600&q=80",
+    "hero_image": "/images/luxury-apartments.jpg",
     "gallery": [
-      "https://images.unsplash.com/photo-1574362848149-11496d93a7c7?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80"
+      "/images/luxury-apartments.jpg",
+      "/images/residential-plots.jpg"
     ],
     "description": "Wave Dream Homes represents the ultimate sweet spot between affordability, smart city amenities, and immediate habitability. Situated in Sector 5 right next to Dream Bazaar, these compact yet space-maximized homes are occupied by over 800+ families. Ideal for first-time buyers and rental-income seekers looking for instant tenant demand from nearby industrial & tech corridors.",
     "key_highlights": [
@@ -255,11 +252,10 @@
     "is_featured": true,
     "is_hot_deal": true,
     "badge": "High Demand Plots",
-    "hero_image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=80",
+    "hero_image": "/images/residential-plots.jpg",
     "gallery": [
-      "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80"
+      "/images/residential-plots.jpg",
+      "/images/luxury-villa.webp"
     ],
     "description": "Construct your dream bespoke bungalow or multi-floor family haven on official freehold plots within Wave City. Featuring master-planned arterial roadways (30-meter to 60-meter wide), 100% underground drainage, sewage and fiber optics networks, and 24x7 automated command-and-control center monitoring. These plots represent the most liquid and rapidly appreciating land asset along the entire NH-24 / NH-9 corridor.",
     "key_highlights": [
@@ -340,11 +336,10 @@
     "is_featured": true,
     "is_hot_deal": false,
     "badge": "Operational Hub",
-    "hero_image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1600&q=80",
+    "hero_image": "/images/commercial-retail.jpg",
     "gallery": [
-      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1567449303078-57ad995bd301?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80"
+      "/images/commercial-retail.jpg",
+      "/images/luxury-apartments.jpg"
     ],
     "description": "Wave Galleria is the undisputed commercial anchor and bustling lifestyle nerve-center of Wave City. Spread over 2.5 acres across five expansive levels, it houses functional supermarkets, pharmacy chains, multi-cuisine restaurants, banks, and boutique offices. PropertyKraft maintains its flagship advisory office right here on the 2nd Floor (SF-102), providing immediate on-ground assistance.",
     "key_highlights": [
@@ -424,10 +419,10 @@
     "is_featured": false,
     "is_hot_deal": true,
     "badge": "Hot New Launch",
-    "hero_image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1600&q=80",
+    "hero_image": "/images/luxury-apartments.jpg",
     "gallery": [
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
+      "/images/luxury-apartments.jpg",
+      "/images/luxury-villa.webp"
     ],
     "description": "SKA Divine delivers sleek metropolitan high-rise living right within the expansive horizons of Wave City. Crafted with Mivan aluminum shuttering for earthquake-resistant strength, these contemporary homes offer expansive living layouts, dedicated work-from-home corners, and a lavish clubhouse overlooking lush manicured theme gardens.",
     "key_highlights": [
@@ -494,10 +489,10 @@
     "is_featured": false,
     "is_hot_deal": false,
     "badge": "Independent Living",
-    "hero_image": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1600&q=80",
+    "hero_image": "/images/luxury-villa.webp",
     "gallery": [
-      "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
+      "/images/luxury-villa.webp",
+      "/images/residential-plots.jpg"
     ],
     "description": "Experience the peaceful charm of an independent floor without the hassles of standalone plotting. Wave Executive Floors offers boutique G+2 buildings nestled along tree-lined community roads. Ground floor buyers enjoy dedicated manicured lawns, while top-floor units command exclusive terrace rights.",
     "key_highlights": [

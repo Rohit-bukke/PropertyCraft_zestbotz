@@ -117,7 +117,7 @@ export default function CategoryShowcase({
                     backgroundColor: "#F1F5F9"
                   }}>
                     <img
-                      src={cat.image_url}
+                      src={cat.image_url || cat.image}
                       alt={cat.name}
                       style={{
                         width: "100%",

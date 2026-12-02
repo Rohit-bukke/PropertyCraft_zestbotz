@@ -127,28 +127,28 @@ class PropertyService:
                 "slug": "apartments",
                 "name": "Luxury & Smart Apartments",
                 "description": "High-efficiency 1, 2, 3 & 4 BHK residences with modern clubhouses and smart controls.",
-                "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80"
+                "image": "/images/luxury-apartments.jpg"
             },
             "Plots": {
                 "id": "plots",
                 "slug": "plots",
                 "name": "Freehold Residential Plots",
                 "description": "Master-planned villa plots with wide roads, underground cabling & instant registry.",
-                "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80"
+                "image": "/images/residential-plots.jpg"
             },
             "Villas": {
                 "id": "villas",
                 "slug": "villas",
                 "name": "Luxury Villas & Floors",
                 "description": "Exclusive low-rise independent floors and signature Skyvillas with private terraces.",
-                "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80"
+                "image": "/images/luxury-villa.webp"
             },
             "Commercial": {
                 "id": "commercial",
                 "slug": "commercial",
                 "name": "Commercial & High-Street Retail",
                 "description": "Prime high-street shops, food courts & corporate offices with assured high footfall.",
-                "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80"
+                "image": "/images/commercial-retail.jpg"
             }
         }
 

@@ -48,10 +48,11 @@ const FALLBACK_PROPERTIES = [
     is_featured: true,
     is_hot_deal: false,
     badge: "Signature Luxury",
-    hero_image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1600&q=80",
+    hero_image: "/images/luxury-villa.webp",
     gallery: [
-      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
+      "/images/luxury-villa.webp",
+      "/images/luxury-apartments.jpg",
+      "/images/residential-plots.jpg"
     ],
     description: "Wave Veridia sets a benchmark in elite suburban living within Wave City. Designed by master architects Palafox Associates (Spain), Veridia features exclusive 4 BHK Low-Rise Residences and colossal 5 BHK duplex Skyvillas with double-height ceiling living rooms and private panoramic terraces. Privileged access to the 30,000 sq.ft. Oakwood Clubhouse.",
     key_highlights: [
@@ -118,9 +119,10 @@ const FALLBACK_PROPERTIES = [
     "is_featured": true,
     "is_hot_deal": true,
     "badge": "Best Seller 2026",
-    "hero_image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1600&q=80",
+    "hero_image": "/images/luxury-apartments.jpg",
     "gallery": [
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80"
+      "/images/luxury-apartments.jpg",
+      "/images/luxury-villa.webp"
     ],
     "description": "Wave Eligo is a premier mid-rise enclave crafted for upwardly mobile urban families who demand both nature and digital convenience. Located within Greenwood Enclave right alongside Wave City's central boulevard.",
     "key_highlights": [
@@ -175,8 +177,11 @@ const FALLBACK_PROPERTIES = [
     "is_featured": true,
     "is_hot_deal": true,
     "badge": "High Demand Plots",
-    "hero_image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=80",
-    "gallery": [],
+    "hero_image": "/images/residential-plots.jpg",
+    "gallery": [
+      "/images/residential-plots.jpg",
+      "/images/luxury-villa.webp"
+    ],
     "description": "Construct your dream bespoke bungalow on official freehold plots within Wave City. Master-planned arterial roadways (30-60m wide), 100% underground drainage, sewage and fiber optics networks.",
     "key_highlights": [
       "Sizes: 135 Sq. Yd. up to 500 Sq. Yd.",
@@ -220,8 +225,11 @@ const FALLBACK_PROPERTIES = [
     "is_featured": true,
     "is_hot_deal": false,
     "badge": "Operational Hub",
-    "hero_image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1600&q=80",
-    "gallery": [],
+    "hero_image": "/images/commercial-retail.jpg",
+    "gallery": [
+      "/images/commercial-retail.jpg",
+      "/images/luxury-apartments.jpg"
+    ],
     "description": "Wave Galleria is the lifestyle nerve-center of Wave City. Houses functional supermarkets, pharmacy chains, multi-cuisine food courts, and boutique offices. PropertyKraft maintains its flagship advisory office right on the 2nd Floor (SF-102).",
     "key_highlights": [
       "PropertyKraft Head Office located here (SF-102)",
@@ -250,7 +258,8 @@ const FALLBACK_CATEGORIES = [
     count: 3,
     starting_price: "From ₹32.0 Lakh",
     description: "High-efficiency 1, 2, 3 & 4 BHK residences with modern clubhouses and smart controls.",
-    image: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80"
+    image_url: "/images/luxury-apartments.jpg",
+    image: "/images/luxury-apartments.jpg"
   },
   {
     id: "plots",
@@ -259,7 +268,8 @@ const FALLBACK_CATEGORIES = [
     count: 1,
     starting_price: "From ₹75.0 Lakh",
     description: "Master-planned villa plots with wide roads, underground cabling & instant registry.",
-    image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80"
+    image_url: "/images/residential-plots.jpg",
+    image: "/images/residential-plots.jpg"
   },
   {
     id: "villas",
@@ -268,7 +278,8 @@ const FALLBACK_CATEGORIES = [
     count: 2,
     starting_price: "From ₹65.0 Lakh",
     description: "Exclusive low-rise independent floors and signature Skyvillas with private terraces.",
-    image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80"
+    image_url: "/images/luxury-villa.webp",
+    image: "/images/luxury-villa.webp"
   },
   {
     id: "commercial",
@@ -277,7 +288,8 @@ const FALLBACK_CATEGORIES = [
     count: 1,
     starting_price: "From ₹38.0 Lakh",
     description: "Prime high-street shops, food courts & corporate offices with assured high footfall.",
-    image: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80"
+    image_url: "/images/commercial-retail.jpg",
+    image: "/images/commercial-retail.jpg"
   }
 ];
 

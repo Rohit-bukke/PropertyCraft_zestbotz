@@ -267,6 +267,104 @@ export default function Hero({
             </form>
           </div>
 
+          {/* Visual Architectural Portfolio Strip - Full-Fledged Showcase */}
+          <div className="row g-2 g-md-3 mb-4">
+            {[
+              {
+                title: "Luxury Villas & Floors",
+                subtitle: "Wave Veridia • From ₹65L",
+                category: "Villas",
+                image: "/images/luxury-villa.webp"
+              },
+              {
+                title: "Smart High-Rise Apartments",
+                subtitle: "Eligo & Dream Homes • From ₹32L",
+                category: "Apartments",
+                image: "/images/luxury-apartments.jpg"
+              },
+              {
+                title: "Freehold Residential Plots",
+                subtitle: "135–500 Sq. Yd. • From ₹75L",
+                category: "Plots",
+                image: "/images/residential-plots.jpg"
+              },
+              {
+                title: "Commercial & High-Street",
+                subtitle: "Wave Galleria • From ₹38L",
+                category: "Commercial",
+                image: "/images/commercial-retail.jpg"
+              }
+            ].map((item) => (
+              <div key={item.category} className="col-6 col-lg-3">
+                <div
+                  onClick={() => {
+                    onSelectCategory(item.category);
+                    const el = document.getElementById("properties-section");
+                    if (el) el.scrollIntoView({ behavior: "smooth" });
+                  }}
+                  style={{
+                    position: "relative",
+                    height: "145px",
+                    borderRadius: "var(--radius-lg)",
+                    overflow: "hidden",
+                    cursor: "pointer",
+                    border: "1px solid #E2E8F0",
+                    boxShadow: "var(--shadow-sm)",
+                    transition: "transform 0.25s ease, box-shadow 0.25s ease"
+                  }}
+                  onMouseEnter={(e) => {
+                    e.currentTarget.style.transform = "translateY(-3px)";
+                    e.currentTarget.style.boxShadow = "var(--shadow-md)";
+                  }}
+                  onMouseLeave={(e) => {
+                    e.currentTarget.style.transform = "translateY(0)";
+                    e.currentTarget.style.boxShadow = "var(--shadow-sm)";
+                  }}
+                >
+                  <img
+                    src={item.image}
+                    alt={item.title}
+                    style={{
+                      width: "100%",
+                      height: "100%",
+                      objectFit: "cover",
+                      display: "block"
+                    }}
+                  />
+                  <div style={{
+                    position: "absolute",
+                    inset: 0,
+                    background: "linear-gradient(to top, rgba(15, 23, 42, 0.84) 0%, rgba(15, 23, 42, 0.15) 60%, transparent 100%)"
+                  }} />
+                  <div style={{
+                    position: "absolute",
+                    bottom: "0.65rem",
+                    left: "0.75rem",
+                    right: "0.75rem",
+                    textAlign: "left"
+                  }}>
+                    <div style={{
+                      color: "#FFFFFF",
+                      fontSize: "clamp(0.78rem, 2vw, 0.9rem)",
+                      fontWeight: 700,
+                      lineHeight: 1.2
+                    }}>
+                      {item.title}
+                    </div>
+                    <div style={{
+                      color: "#FDE68A",
+                      fontSize: "0.7rem",
+                      fontWeight: 600,
+                      marginTop: "2px"
+                    }}>
+                      {item.subtitle}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+
           {/* 4 Pillars Trust Metrics - Responsive Bootstrap Grid */}
           <div className="row g-2 g-md-3 justify-content-center">
             <div className="col-6 col-md-3">
