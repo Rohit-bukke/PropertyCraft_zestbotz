@@ -587,7 +587,7 @@ export default function PropertyDetailModal({
             </button>
 
             <a
-              href={`https://wa.me/919212224545?text=Hi%20PropertyKraft,%20I%20am%20interested%20in%20${encodeURIComponent(property.title)}%20at%20Wave%20City.`}
+              href={`https://wa.me/917678118972?text=Hi%20PropertyKraft,%20I%20am%20interested%20in%20${encodeURIComponent(property.title)}%20at%20Wave%20City.`}
               target="_blank"
               rel="noreferrer"
               style={{

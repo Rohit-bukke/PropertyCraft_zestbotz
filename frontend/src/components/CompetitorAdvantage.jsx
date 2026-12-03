@@ -30,7 +30,7 @@ export default function CompetitorAdvantage({ onOpenSiteVisit }) {
     },
     {
       feature: "Permanent Township Presence",
-      propertyKraft: "Physical Advisory Lounge at Wave Galleria (SF-102)",
+      propertyKraft: "Physical Advisory Office at 19 E, NH-24, Opp. Veridia, Sec-2",
       genericBrokers: "Remote or temporary roadside kiosks"
     }
   ];
@@ -166,7 +166,7 @@ export default function CompetitorAdvantage({ onOpenSiteVisit }) {
                 Experience the PropertyKraft Benchmark Today
               </h3>
               <p style={{ color: "#64748B", fontSize: "0.88rem", margin: 0 }}>
-                Meet our Senior Strategists at Wave Galleria (SF-102) for a coffee and a bespoke portfolio assessment.
+                Meet our Senior Strategists at 19 E, NH-24, Opposite Veridia, Sector 2, Wave City for a coffee and a bespoke portfolio assessment.
               </p>
             </div>
 

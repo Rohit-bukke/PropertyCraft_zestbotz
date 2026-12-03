@@ -1,13 +1,8 @@
 import React, { useState } from "react";
 import { 
   Search, 
-  MapPin, 
-  Sparkles, 
-  ArrowRight, 
-  ShieldCheck, 
-  BadgePercent, 
-  CheckCircle2,
-  TrendingUp,
+  Phone,
+  MessageCircle,
   Award
 } from "lucide-react";
 
@@ -76,11 +71,11 @@ export default function Hero({
             display: "inline-flex",
             alignItems: "center",
             gap: "0.5rem",
-            padding: "0.35rem 1rem",
+            padding: "0.38rem 1.05rem",
             borderRadius: "100px",
             background: "#FEF3C7",
             border: "1px solid #FDE68A",
-            marginBottom: "1.25rem",
+            marginBottom: "1.15rem",
             boxShadow: "0 1px 3px rgba(180, 83, 9, 0.08)",
             maxWidth: "100%"
           }}>
@@ -89,37 +84,67 @@ export default function Hero({
               color: "#92400E", 
               fontSize: "clamp(0.72rem, 2.5vw, 0.8rem)", 
               fontWeight: 700, 
-              letterSpacing: "0.03em",
+              letterSpacing: "0.06em",
               textTransform: "uppercase"
             }}>
-              Premier Wave City & NH-24 Real Estate Advisory
+              DELHI NCR’S MOST TRUSTED
             </span>
           </div>
 
-          {/* Large Headline */}
+          {/* Large Clean Modern Headline */}
           <h1 style={{
-            fontFamily: "var(--font-serif)",
-            fontSize: "clamp(1.9rem, 4.5vw, 3.35rem)",
-            fontWeight: 700,
+            fontFamily: "var(--font-sans)",
+            fontSize: "clamp(2.1rem, 5vw, 3.65rem)",
+            fontWeight: 800,
             color: "#0F172A",
-            lineHeight: 1.18,
-            marginBottom: "1.2rem",
-            letterSpacing: "-0.02em"
+            lineHeight: 1.12,
+            marginBottom: "1rem",
+            letterSpacing: "-0.03em"
           }}>
-            Invest in <span style={{ color: "var(--gold-primary)" }}>Wave City</span> with Complete Confidence & Direct Builder Allotments
+            <span style={{ color: "var(--gold-primary)" }}>Wave City</span> Property Consultants
           </h1>
 
           {/* Subheading */}
           <p style={{
-            fontSize: "clamp(0.92rem, 2.2vw, 1.15rem)",
+            fontSize: "clamp(0.95rem, 2.2vw, 1.15rem)",
             color: "#475569",
-            maxWidth: "760px",
-            margin: "0 auto 2rem",
-            lineHeight: 1.6
+            maxWidth: "700px",
+            margin: "0 auto 1.5rem",
+            lineHeight: 1.6,
+            fontWeight: 500
           }}>
-            Official channel advisory for Veridia, Eligo, Dream Homes, and Freehold Villa Plots. 
-            Enjoy <strong style={{ color: "#0F172A" }}>0% Brokerage</strong>, transparent pricing, and VIP site tours with our senior Wave City specialists.
+            Expert guidance. Best deals. Hassle-free experience. We help you find & invest in the right property in Wave City.
           </p>
+
+          {/* Direct Call & WhatsApp Action Buttons */}
+          <div className="d-flex justify-content-center align-items-center gap-2 gap-sm-3 flex-wrap mb-4">
+            <a
+              href="tel:+917678118972"
+              className="btn-gold"
+              style={{ padding: "0.75rem 1.5rem", fontSize: "0.95rem", textDecoration: "none" }}
+            >
+              <Phone size={16} />
+              <span>Call Now: 7678118972</span>
+            </a>
+
+            <a
+              href="https://wa.me/917678118972?text=Hello,%20I%20am%20interested%20in%20Wave%20City%20properties."
+              target="_blank"
+              rel="noreferrer"
+              className="btn-secondary"
+              style={{
+                padding: "0.75rem 1.4rem",
+                fontSize: "0.95rem",
+                textDecoration: "none",
+                borderColor: "#86EFAC",
+                backgroundColor: "#F0FDF4",
+                color: "#15803D"
+              }}
+            >
+              <MessageCircle size={16} color="#16A34A" />
+              <span>WhatsApp Us</span>
+            </a>
+          </div>
 
           {/* Luxury Instant Search Card - Bootstrap Grid Powered */}
           <div style={{
@@ -383,10 +408,10 @@ export default function Hero({
                   fontWeight: 800,
                   color: "#0F172A"
                 }}>
-                  4,500 <span style={{ color: "var(--gold-primary)", fontSize: "0.85rem" }}>Acres</span>
+                  20+ <span style={{ color: "var(--gold-primary)", fontSize: "0.85rem" }}>Years</span>
                 </div>
                 <div style={{ fontSize: "0.74rem", color: "#64748B", fontWeight: 600, marginTop: "2px" }}>
-                  Hi-Tech Smart Township
+                  Combined Experience
                 </div>
               </div>
             </div>
@@ -407,10 +432,10 @@ export default function Hero({
                   fontWeight: 800,
                   color: "#0F172A"
                 }}>
-                  0% <span style={{ color: "#16A34A", fontSize: "0.85rem" }}>Brokerage</span>
+                  1000+ <span style={{ color: "#16A34A", fontSize: "0.85rem" }}>Clients</span>
                 </div>
                 <div style={{ fontSize: "0.74rem", color: "#64748B", fontWeight: 600, marginTop: "2px" }}>
-                  Direct Builder Allotment
+                  Happy Homeowners
                 </div>
               </div>
             </div>
@@ -431,10 +456,10 @@ export default function Hero({
                   fontWeight: 800,
                   color: "#0F172A"
                 }}>
-                  15 <span style={{ color: "var(--gold-primary)", fontSize: "0.85rem" }}>Mins</span>
+                  ₹500Cr+ <span style={{ color: "var(--gold-primary)", fontSize: "0.85rem" }}>Advised</span>
                 </div>
                 <div style={{ fontSize: "0.74rem", color: "#64748B", fontWeight: 600, marginTop: "2px" }}>
-                  To Noida Sec 62 via DME
+                  Worth Property Sold
                 </div>
               </div>
             </div>
@@ -455,10 +480,10 @@ export default function Hero({
                   fontWeight: 800,
                   color: "#0F172A"
                 }}>
-                  100% <span style={{ color: "#2563EB", fontSize: "0.85rem" }}>RERA</span>
+                  125–1000 <span style={{ color: "#2563EB", fontSize: "0.85rem" }}>Sq.Yd</span>
                 </div>
                 <div style={{ fontSize: "0.74rem", color: "#64748B", fontWeight: 600, marginTop: "2px" }}>
-                  Clear Legal Titles
+                  Residential Plots
                 </div>
               </div>
             </div>

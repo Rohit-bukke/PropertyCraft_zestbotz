@@ -10,10 +10,10 @@ class Settings(BaseSettings):
     BRAND_NAME: str = "PropertyKraft"
     BRAND_TAGLINE: str = "Premier Real Estate Advisory & Township Specialists"
     LOCATION_FOCUS: str = "Wave City, NH-24 / NH-9, Ghaziabad, Delhi-NCR"
-    PHONE: str = "+91 6301785285"
-    WHATSAPP: str = "+91 63017 85285"
-    EMAIL: str = "info@propertykraft.in"
-    OFFICE_ADDRESS: str = "SF-102, Wave Galleria, Sector-3, Wave City, Ghaziabad, UP 201002"
+    PHONE: str = "+91 76781 18972"
+    WHATSAPP: str = "+91 76781 18972"
+    EMAIL: str = "info@fairdealwavecity.com"
+    OFFICE_ADDRESS: str = "19 E, NH 24, Opposite Veridia, Sector 2, Wave City, Ghaziabad, Uttar Pradesh - 201001"
     RERA_REGISTRATION: str = "UPRERAAGT12490 / Certified Advisory Partner"
     
     # CORS

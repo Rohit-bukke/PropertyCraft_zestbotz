@@ -72,13 +72,13 @@ export default function Navbar({
               <span className="d-none d-md-inline" style={{ color: "#CBD5E1" }}>|</span>
               <span className="d-none d-md-inline-flex align-items-center gap-1" style={{ color: "#64748B", fontSize: "0.78rem" }}>
                 <MapPin size={13} color="#C59A27" />
-                Wave Galleria SF-102, Wave City
+                19 E, NH-24, Opp. Veridia, Sec-2, Wave City
               </span>
             </div>
 
             <div className="d-flex align-items-center gap-3">
               <a 
-                href="tel:+919212224545" 
+                href="tel:+917678118972" 
                 style={{ 
                   color: "#1E293B", 
                   textDecoration: "none", 
@@ -91,10 +91,10 @@ export default function Navbar({
                 }}
               >
                 <Phone size={13} color="#C59A27" />
-                <span>+91 92122 24545</span>
+                <span>+91 76781 18972</span>
               </a>
               <a 
-                href="https://wa.me/919212224545?text=Hello%20PropertyKraft,%20I%20am%20interested%20in%20Wave%20City%20properties." 
+                href="https://wa.me/917678118972?text=Hello%20PropertyKraft,%20I%20am%20interested%20in%20Wave%20City%20properties." 
                 target="_blank" 
                 rel="noreferrer"
                 style={{ 

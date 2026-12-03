@@ -165,13 +165,13 @@ export default function SiteVisitModal({
                   {bookingRef}
                 </div>
                 <div style={{ fontSize: "0.76rem", color: "#B45309", marginTop: "3px", fontWeight: 600 }}>
-                  Assigned Concierge: Wave Galleria SF-102 Office Team
+                  Assigned Concierge: 19 E, NH-24, Opp. Veridia, Sector 2 Team
                 </div>
               </div>
 
               <div className="d-flex flex-column gap-2">
                 <a
-                  href={`https://wa.me/919212224545?text=Hello%20PropertyKraft,%20my%20Site%20Visit%20Pass%20is%20${bookingRef}%20for%20${encodeURIComponent(selectedPropertyTitle)}.`}
+                  href={`https://wa.me/917678118972?text=Hello%20PropertyKraft,%20my%20Site%20Visit%20Pass%20is%20${bookingRef}%20for%20${encodeURIComponent(selectedPropertyTitle)}.`}
                   target="_blank"
                   rel="noreferrer"
                   style={{
@@ -319,7 +319,7 @@ export default function SiteVisitModal({
                     cursor: "pointer"
                   }}
                 >
-                  <option value="wave_galleria">Direct Meeting at PropertyKraft Lounge (Wave Galleria SF-102)</option>
+                  <option value="wave_galleria">Direct Meeting at Advisory Office (19 E, NH-24, Opp. Veridia, Sec 2)</option>
                   <option value="noida_62">Complimentary Executive Pickup from Noida Electronic City Metro (Sec 62)</option>
                   <option value="vaishali">Complimentary Executive Pickup from Vaishali Metro Station (Blue Line)</option>
                   <option value="direct">Direct Site Location (Meet Specialist on-site)</option>

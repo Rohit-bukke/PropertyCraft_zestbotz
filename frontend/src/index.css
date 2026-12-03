@@ -83,12 +83,19 @@ body {
 }
 
 /* Typography Helpers */
-h1, h2, h3, h4, h5, h6, .font-serif {
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-sans);
+  color: var(--text-primary);
+  letter-spacing: -0.025em;
+  font-weight: 800;
+  margin-bottom: 0;
+}
+
+.font-serif {
   font-family: var(--font-serif);
   color: var(--text-primary);
   letter-spacing: -0.015em;
   font-weight: 700;
-  margin-bottom: 0;
 }
 
 .font-sans-title {

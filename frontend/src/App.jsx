@@ -26,6 +26,288 @@ import {
 // Fallback initial dataset in case backend is loading
 const FALLBACK_PROPERTIES = [
   {
+    id: "prop-jade-county-wave-city",
+    slug: "jade-county-wave-city",
+    title: "Jade County",
+    subtitle: "Nature-Inspired 3BHK - 4BHK Luxury Homes in Wave City",
+    category: "Apartments",
+    developer: "County Group",
+    location: "Wave City, NH-24, Ghaziabad",
+    sector: "Sector 2 / Central Greens",
+    price_starting_inr: 27117000,
+    price_max_inr: 42000000,
+    price_starting_formatted: "₹2.71 Cr*",
+    price_per_sqft: 10800,
+    configuration: "3 & 4 BHK Luxury Residences",
+    bhk_options: ["3 BHK", "4 BHK"],
+    rera_id: "UPRERAPRJ_JADE_WAVE",
+    possession_date: "Dec 2028",
+    construction_status: "New Launch",
+    area_range_sqft: "2,350 - 3,650 Sq. Ft.",
+    tags: ["Nature Inspired", "End-user Families", "Clubhouse & Parks", "Smart Features"],
+    is_featured: true,
+    is_hot_deal: true,
+    badge: "Featured Luxury",
+    hero_image: "/images/jade-county.jpg",
+    gallery: [
+      "/images/jade-county.jpg",
+      "/images/luxury-apartments.jpg",
+      "/images/gaur-nyc.jpg"
+    ],
+    description: "Jade County delivers nature-inspired 3 & 4 BHK luxury homes in Wave City designed for end-user families seeking balanced luxury, expansive green parks, and modern smart home features.",
+    key_highlights: [
+      "Nature-inspired architecture with landscaped central greens",
+      "Starting from ₹2,71,17,000/- with flexible payment plans",
+      "Exclusive clubhouse, parks, and multi-tier smart security"
+    ],
+    amenities: [
+      { name: "Grand Clubhouse & Parks", category: "Leisure" },
+      { name: "Smart Home Features", category: "Tech" },
+      { name: "24/7 Multi-Tier Security", category: "Safety" }
+    ],
+    floor_plans: [],
+    connectivity: [
+      { destination: "Delhi-Meerut Expressway", distance_km: 1.0, time_mins: 2, type: "Highway" },
+      { destination: "Noida Sector 62 Metro", distance_km: 14.0, time_mins: 15, type: "Metro" }
+    ],
+    brochure_url: "/downloads/jade-county.pdf",
+    rental_yield_pct: 5.2,
+    projected_roi_3yr_pct: 40.0
+  },
+  {
+    id: "prop-gaur-nyc-residences",
+    slug: "gaur-nyc-residences-wave-city",
+    title: "Gaur NYC Residences",
+    subtitle: "Manhattan-Inspired 2, 3 & 4 BHK Luxury Apartments",
+    category: "Apartments",
+    developer: "Gaurs Group",
+    location: "Wave City, NH-24, Ghaziabad",
+    sector: "Sector 2 / NH-24 Frontage",
+    price_starting_inr: 26517790,
+    price_max_inr: 41000000,
+    price_starting_formatted: "₹2.65 Cr*",
+    price_per_sqft: 10500,
+    configuration: "2, 3 & 4 BHK Luxury Apartments",
+    bhk_options: ["2 BHK", "3 BHK", "4 BHK"],
+    rera_id: "UPRERAPRJ_GAUR_NYC",
+    possession_date: "Dec 2028",
+    construction_status: "New Launch",
+    area_range_sqft: "2,210 - 3,800 Sq. Ft.",
+    tags: ["Manhattan Inspired", "Pool & Spa", "Urban Sophistication", "Smart Features"],
+    is_featured: true,
+    is_hot_deal: true,
+    badge: "Manhattan Luxury",
+    hero_image: "/images/gaur-nyc.jpg",
+    gallery: [
+      "/images/gaur-nyc.jpg",
+      "/images/jade-county.jpg",
+      "/images/luxury-apartments.jpg"
+    ],
+    description: "Gaur NYC Residences brings Manhattan-inspired urban sophistication to Wave City NH-24, featuring iconic Art Deco towers, resort-grade pool, spa, and sports facilities.",
+    key_highlights: [
+      "Manhattan-inspired Art Deco elevation & grand podium",
+      "Starting from ₹2,65,17,790/- for spacious 2, 3 & 4 BHK units",
+      "Pool, Spa, Sports complex & smart home automation"
+    ],
+    amenities: [
+      { name: "Swimming Pool & Spa", category: "Leisure" },
+      { name: "Sports & Fitness Arena", category: "Sports" },
+      { name: "Smart Home Features", category: "Tech" }
+    ],
+    floor_plans: [],
+    connectivity: [
+      { destination: "Delhi-Meerut Expressway", distance_km: 0.8, time_mins: 2, type: "Highway" },
+      { destination: "Akshardham Temple, Delhi", distance_km: 24.0, time_mins: 22, type: "Highway" }
+    ],
+    brochure_url: "/downloads/gaur-nyc.pdf",
+    rental_yield_pct: 5.5,
+    projected_roi_3yr_pct: 44.0
+  },
+  {
+    id: "prop-gulshan-empire",
+    slug: "gulshan-empire-wave-city",
+    title: "Gulshan Empire",
+    subtitle: "Contemporary Ultra-Luxury 3 & 4 BHK Homes",
+    category: "Apartments",
+    developer: "Gulshan Homz",
+    location: "Wave City, NH-24, Ghaziabad",
+    sector: "Sector 2 / Wave City",
+    price_starting_inr: 21787510,
+    price_max_inr: 34000000,
+    price_starting_formatted: "₹2.18 Cr*",
+    price_per_sqft: 9800,
+    configuration: "3 & 4 BHK Ultra Luxury Homes",
+    bhk_options: ["3 BHK", "4 BHK"],
+    rera_id: "UPRERAPRJ_GULSHAN",
+    possession_date: "Mid 2028",
+    construction_status: "Under Construction",
+    area_range_sqft: "2,100 - 3,200 Sq. Ft.",
+    tags: ["Contemporary Luxury", "HNI Buyers", "Prestige Living", "Premium Clubhouse"],
+    is_featured: true,
+    is_hot_deal: false,
+    badge: "Prestige Living",
+    hero_image: "/images/luxury-apartments.jpg",
+    gallery: [
+      "/images/luxury-apartments.jpg",
+      "/images/jade-county.jpg"
+    ],
+    description: "Gulshan Empire offers contemporary ultra-luxury 3 & 4 BHK homes tailored for HNI buyers and luxury seekers, complete with a premium clubhouse and smart living amenities.",
+    key_highlights: [
+      "Contemporary luxury architecture designed for HNI families",
+      "Starting from ₹2,17,87,510/-",
+      "Premium clubhouse, concierge & smart home features"
+    ],
+    amenities: [
+      { name: "Premium Clubhouse", category: "Leisure" },
+      { name: "Smart Home Features", category: "Tech" }
+    ],
+    floor_plans: [],
+    connectivity: [
+      { destination: "Delhi-Meerut Expressway", distance_km: 1.2, time_mins: 3, type: "Highway" }
+    ],
+    brochure_url: "/downloads/gulshan-empire.pdf",
+    rental_yield_pct: 5.3,
+    projected_roi_3yr_pct: 41.0
+  },
+  {
+    id: "prop-karyan-trevana",
+    slug: "karyan-trevana-wave-city",
+    title: "Karyan Trevana",
+    subtitle: "Resort-Style 3 & 4 BHK Luxury Homes in Wave City",
+    category: "Apartments",
+    developer: "Karyan Infratech",
+    location: "Wave City, NH-24, Ghaziabad",
+    sector: "Sector 3 / Wave City",
+    price_starting_inr: 19744025,
+    price_max_inr: 29500000,
+    price_starting_formatted: "₹1.97 Cr*",
+    price_per_sqft: 8900,
+    configuration: "3 & 4 BHK Luxury Homes",
+    bhk_options: ["3 BHK", "4 BHK"],
+    rera_id: "UPRERAPRJ_TREVANA",
+    possession_date: "2028",
+    construction_status: "Under Construction",
+    area_range_sqft: "1,950 - 2,900 Sq. Ft.",
+    tags: ["Resort Style Living", "Relaxed Luxury", "Resort Amenities", "Smart Features"],
+    is_featured: true,
+    is_hot_deal: false,
+    badge: "Resort Living",
+    hero_image: "/images/luxury-villa.webp",
+    gallery: [
+      "/images/luxury-villa.webp",
+      "/images/jade-county.jpg"
+    ],
+    description: "Karyan Trevana brings relaxed, resort-style 3 & 4 BHK luxury living to Wave City with lush water courts, wellness decks, and resort-grade amenities.",
+    key_highlights: [
+      "Resort-style architecture for relaxed luxury living",
+      "Starting from ₹1,97,44,025/-",
+      "Smart home controls & wellness resort amenities"
+    ],
+    amenities: [
+      { name: "Resort Amenities & Pool", category: "Leisure" },
+      { name: "Smart Features", category: "Tech" }
+    ],
+    floor_plans: [],
+    connectivity: [
+      { destination: "Delhi-Meerut Expressway", distance_km: 1.3, time_mins: 3, type: "Highway" }
+    ],
+    brochure_url: "/downloads/karyan-trevana.pdf",
+    rental_yield_pct: 5.0,
+    projected_roi_3yr_pct: 38.0
+  },
+  {
+    id: "prop-ska-divine",
+    slug: "ska-divine-wave-city",
+    title: "SKA Divine",
+    subtitle: "3 & 4 BHK Premium Homes with Mivan Construction",
+    category: "Apartments",
+    developer: "SKA Group",
+    location: "Wave City, NH-24, Ghaziabad",
+    sector: "Sector 3 / Wave City",
+    price_starting_inr: 18086250,
+    price_max_inr: 26500000,
+    price_starting_formatted: "₹1.81 Cr*",
+    price_per_sqft: 8600,
+    configuration: "3 & 4 BHK Premium Homes",
+    bhk_options: ["3 BHK", "4 BHK"],
+    rera_id: "UPRERAPRJ_SKA_DIVINE",
+    possession_date: "2028",
+    construction_status: "Under Construction",
+    area_range_sqft: "1,850 - 2,750 Sq. Ft.",
+    tags: ["Premium Homes", "Mivan Construction", "Clubhouse", "Smart Living"],
+    is_featured: true,
+    is_hot_deal: true,
+    badge: "Premium Launch",
+    hero_image: "/images/jade-county.jpg",
+    gallery: [
+      "/images/jade-county.jpg",
+      "/images/luxury-apartments.jpg"
+    ],
+    description: "SKA Divine offers modern 3 & 4 BHK premium homes in Wave City featuring earthquake-resistant Mivan construction, dual clubhouses, and direct NH-24 expressway connectivity.",
+    key_highlights: [
+      "Starting from ₹1,80,86,250/-",
+      "Advanced Mivan construction & modern clubhouse",
+      "Adjacent to high-street retail & schools"
+    ],
+    amenities: [
+      { name: "Temperature Controlled Pool", category: "Sports" },
+      { name: "Clubhouse & Gym", category: "Fitness" }
+    ],
+    floor_plans: [],
+    connectivity: [
+      { destination: "Delhi-Meerut Expressway", distance_km: 1.2, time_mins: 3, type: "Highway" }
+    ],
+    brochure_url: "/downloads/ska-divine.pdf",
+    rental_yield_pct: 5.1,
+    projected_roi_3yr_pct: 39.0
+  },
+  {
+    id: "prop-ska-imperia",
+    slug: "ska-imperia-wave-city",
+    title: "SKA Imperia",
+    subtitle: "3 BHK Luxury Homes in Wave City",
+    category: "Apartments",
+    developer: "SKA Group",
+    location: "Wave City, NH-24, Ghaziabad",
+    sector: "Sector 4 / Wave City",
+    price_starting_inr: 15040000,
+    price_max_inr: 19500000,
+    price_starting_formatted: "₹1.50 Cr*",
+    price_per_sqft: 8200,
+    configuration: "3 BHK Luxury Homes",
+    bhk_options: ["3 BHK"],
+    rera_id: "UPRERAPRJ_SKA_IMPERIA",
+    possession_date: "2027",
+    construction_status: "Under Construction",
+    area_range_sqft: "1,650 - 1,950 Sq. Ft.",
+    tags: ["3 BHK Luxury", "Smart Homes", "Clubhouse", "Park Facing"],
+    is_featured: true,
+    is_hot_deal: false,
+    badge: "3 BHK Luxury",
+    hero_image: "/images/gaur-nyc.jpg",
+    gallery: [
+      "/images/gaur-nyc.jpg",
+      "/images/luxury-apartments.jpg"
+    ],
+    description: "SKA Imperia delivers spacious 3 BHK luxury homes in Wave City starting from ₹1,50,40,000/-, crafted for modern families looking for prime connectivity and green views.",
+    key_highlights: [
+      "Starting from ₹1,50,40,000/- for 3 BHK luxury residences",
+      "Park-facing balconies & modern clubhouse amenities",
+      "15 mins to Noida Sector 62 via 14-lane NH-24"
+    ],
+    amenities: [
+      { name: "Modern Clubhouse", category: "Leisure" },
+      { name: "24/7 Gated Security", category: "Safety" }
+    ],
+    floor_plans: [],
+    connectivity: [
+      { destination: "Noida Sector 62", distance_km: 14.5, time_mins: 15, type: "Metro" }
+    ],
+    brochure_url: "/downloads/ska-imperia.pdf",
+    rental_yield_pct: 5.0,
+    projected_roi_3yr_pct: 37.0
+  },
+  {
     id: "prop-veridia-wave-city",
     slug: "wave-veridia-oakwood-enclave",
     title: "Wave Veridia",
@@ -255,11 +537,11 @@ const FALLBACK_CATEGORIES = [
     id: "apartments",
     slug: "apartments",
     name: "Luxury & Smart Apartments",
-    count: 3,
-    starting_price: "From ₹32.0 Lakh",
-    description: "High-efficiency 1, 2, 3 & 4 BHK residences with modern clubhouses and smart controls.",
-    image_url: "/images/luxury-apartments.jpg",
-    image: "/images/luxury-apartments.jpg"
+    count: 7,
+    starting_price: "From ₹98.0 Lakh",
+    description: "Jade County, Gaur NYC, Karyan Trevana, SKA Divine, SKA Imperia, Gulshan Empire & Wave Eligo.",
+    image_url: "/images/jade-county.jpg",
+    image: "/images/jade-county.jpg"
   },
   {
     id: "plots",

@@ -114,7 +114,7 @@ export default function FAQSection({ faqs = [], onOpenSiteVisit }) {
             Have a specific plot layout query or need custom financial guidance?
           </p>
           <a
-            href="https://wa.me/919212224545?text=Hello%20PropertyKraft,%20I%20have%20a%20question%20regarding%20Wave%20City%20properties."
+            href="https://wa.me/917678118972?text=Hello%20PropertyKraft,%20I%20have%20a%20question%20regarding%20Wave%20City%20properties."
             target="_blank"
             rel="noreferrer"
             className="btn-gold w-mobile-100"
