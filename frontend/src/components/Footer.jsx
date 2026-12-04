@@ -190,6 +190,26 @@ export default function Footer({ onOpenSiteVisit, onOpenCalculator }) {
                 <Clock size={15} color="var(--gold-primary)" style={{ flexShrink: 0 }} />
                 <span style={{ color: "#475569" }}>Open 7 Days: 9:30 AM – 7:30 PM</span>
               </div>
+
+              <div className="mt-1">
+                <a
+                  href="https://maps.google.com/?q=Fairdeal%20Wave%20City,%20NH%2024,%20VERIDIA,%20sector%202,%20Wave%20City,%20Ghaziabad,%20Uttar%20Pradesh"
+                  target="_blank"
+                  rel="noreferrer"
+                  style={{
+                    color: "var(--gold-primary)",
+                    fontWeight: 700,
+                    fontSize: "0.84rem",
+                    textDecoration: "none",
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: "0.3rem"
+                  }}
+                >
+                  <MapPin size={14} />
+                  Get Directions on Google Maps →
+                </a>
+              </div>
             </div>
           </div>
         </div>

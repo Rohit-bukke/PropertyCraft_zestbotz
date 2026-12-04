@@ -89,11 +89,22 @@ export default function Testimonials({ testimonials = [] }) {
                 </div>
 
                 <div style={{ display: "flex", alignItems: "center", gap: "0.75rem", paddingTop: "0.85rem", borderTop: "1px solid #F1F5F9" }}>
-                  <img
-                    src={t.avatar}
-                    alt={t.author || t.name}
-                    style={{ width: "42px", height: "42px", borderRadius: "50%", objectFit: "cover", border: "2px solid #E2E8F0" }}
-                  />
+                  <div style={{
+                    width: "42px",
+                    height: "42px",
+                    borderRadius: "50%",
+                    background: "var(--gold-gradient)",
+                    color: "#FFFFFF",
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    fontWeight: 800,
+                    fontSize: "0.85rem",
+                    flexShrink: 0,
+                    border: "2px solid #FEF3C7"
+                  }}>
+                    {(t.author || t.name || "PK").split(" ").map(n => n[0]).slice(0, 2).join("").toUpperCase()}
+                  </div>
                   <div>
                     <div style={{ fontWeight: 700, color: "#0F172A", fontSize: "0.92rem", display: "flex", alignItems: "center", gap: "0.35rem" }}>
                       <span>{t.author || t.name}</span>

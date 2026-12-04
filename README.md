@@ -113,7 +113,7 @@ python backend/run.py
 **Terminal 2 (Frontend):**
 ```powershell
 cd frontend
-npm run dev
+npm   run dev
 ```
 Open `http://localhost:5173` in your browser.
 

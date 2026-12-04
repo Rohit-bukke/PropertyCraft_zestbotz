@@ -10,6 +10,8 @@ import CalculatorModal from "./components/CalculatorModal";
 import SiteVisitModal from "./components/SiteVisitModal";
 import BrochureModal from "./components/BrochureModal";
 import TownshipHighlights from "./components/TownshipHighlights";
+import AboutSection from "./components/AboutSection";
+import ServicesSection from "./components/ServicesSection";
 import CompetitorAdvantage from "./components/CompetitorAdvantage";
 import Testimonials from "./components/Testimonials";
 import FAQSection from "./components/FAQSection";
@@ -578,35 +580,52 @@ const FALLBACK_CATEGORIES = [
 const FALLBACK_TESTIMONIALS = [
   {
     id: "test-1",
-    name: "Dr. Sameer & Ritu Malhotra",
-    property_bought: "Wave Veridia (Oakwood Enclave - 4 BHK)",
-    role: "Senior Consultant Physician",
-    location: "Moved from Indirapuram",
+    name: "Rahul Kumar",
+    property_bought: "Wave City Residential",
+    role: "Homebuyer",
+    location: "Wave City, NH-24",
     rating: 5,
-    text: "PropertyKraft was instrumental in our shift from Indirapuram to Wave City. Rohit and his advisory team provided direct builder pricing with complete transparency. Living in Veridia with 50 acres of greenery has transformed our family's health and lifestyle.",
-    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
+    text: "They made my home buying journey simple and stress-free. Their team understood my requirements and suggested the right property within my budget.",
     verified: true
   },
   {
     id: "test-2",
-    name: "Vikramaditya Chauhan",
-    property_bought: "Residential Plot (287 Sq. Yd.)",
-    role: "NRI Investor & Tech Entrepreneur",
-    location: "Dubai, UAE",
+    name: "Akash Sharma",
+    property_bought: "Wave City Luxury Homes",
+    role: "Homebuyer",
+    location: "Wave City, NH-24",
     rating: 5,
-    text: "Investing from Dubai requires 100% dependable on-ground partners. PropertyKraft handled everything remotely—from virtual video walkthroughs to title deeds and registry documentation at Ghaziabad registrar office.",
-    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
+    text: "I was looking for a premium property in Wave City and the team helped me compare multiple options before making my decision. Very professional experience.",
     verified: true
   },
   {
     id: "test-3",
-    name: "Ananya Sharma & Rahul Saxena",
-    property_bought: "Wave Eligo (3 BHK Smart Home)",
-    role: "Lead Architects & Designers",
-    location: "Wave City Sector 4",
+    name: "Priya Sharma",
+    property_bought: "Wave City Apartment",
+    role: "Homebuyer",
+    location: "Wave City, NH-24",
     rating: 5,
-    text: "As architects, layout efficiency and natural cross-ventilation were our non-negotiables. PropertyKraft provided side-by-side comparative matrices comparing Eligo against competing projects across NH-24. Closed with zero brokerage!",
-    avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80",
+    text: "The team was transparent, responsive and genuinely helpful throughout the property selection process. I would definitely recommend their service.",
+    verified: true
+  },
+  {
+    id: "test-4",
+    name: "Manish Verma",
+    property_bought: "Residential Plot",
+    role: "Homebuyer",
+    location: "Wave City, NH-24",
+    rating: 5,
+    text: "Excellent property guidance and quick communication. They helped me understand the project details clearly and made the overall buying process much easier.",
+    verified: true
+  },
+  {
+    id: "test-5",
+    name: "Neha Singh",
+    property_bought: "Wave City Floors",
+    role: "Homebuyer",
+    location: "Wave City, NH-24",
+    rating: 5,
+    text: "A trustworthy team with good knowledge of Wave City projects. They helped me find a property that matched my lifestyle and investment expectations.",
     verified: true
   }
 ];
@@ -614,23 +633,28 @@ const FALLBACK_TESTIMONIALS = [
 const FALLBACK_FAQS = [
   {
     id: "faq-1",
-    question: "What is Wave City Ghaziabad and why is it called a Hi-Tech Smart City?",
-    answer: "Wave City is a 4,500-acre master-planned township located directly on the 14-lane Delhi-Meerut Expressway (NH-24). It is pre-certified Platinum Green by IGBC, featuring an IBM-powered central command center, automated water metering, underground utilities, and round-the-clock surveillance."
+    question: "Why should I invest in Wave City?",
+    answer: "Wave City offers planned infrastructure across 4,200+ acres, premium residential projects, excellent 14-lane NH-24 connectivity, AI-enabled smart city features, underground utilities, and strong future growth potential."
   },
   {
     id: "faq-2",
-    question: "Does PropertyKraft charge any brokerage on new booking projects?",
-    answer: "No. PropertyKraft is an authorized, RERA-registered Tier-1 channel partner for Wave City. For all fresh builder bookings (such as Veridia, Eligo, Dream Homes, and plots), our comprehensive advisory, guided site visits, negotiation, and paperwork support are 100% free of brokerage to the buyer."
+    question: "Which projects are available in Wave City?",
+    answer: "Popular projects include Jade County, Gaur NYC Residences, Karyan Trevana, SKA Divine, SKA Imperia, Gulshan Empire, Wave Veridia, Wave Eligo, and Wave Galleria Commercial."
   },
   {
     id: "faq-3",
-    question: "Are residential plots in Wave City freehold and eligible for bank loans?",
-    answer: "Yes, all residential and commercial plots allotted in Wave City are clear-title freehold properties. Major nationalized and private banks including SBI, HDFC, ICICI, and PNB offer plot purchase and construction loan facilities."
+    question: "Do you help with site visits?",
+    answer: "Yes, our team assists with guided site visits, side-by-side project comparison, location briefing, bank loan assistance, and complete buying & documentation support."
   },
   {
     id: "faq-4",
-    question: "How fast can I travel to Delhi and Central Noida from Wave City?",
-    answer: "Thanks to the 14-lane signal-free Delhi-Meerut Expressway (DME), driving to Akshardham Temple / East Delhi takes approximately 20 to 25 minutes. Central Noida Sector 62 is reachable within 12 to 15 minutes."
+    question: "Are plots and luxury apartments both available?",
+    answer: "Yes, Wave City offers freehold residential plots (125 to 1000 Sq. Yds.), luxury 2/3/4 BHK apartments, independent floors, villas, and commercial spaces depending on your lifestyle and investment goals."
+  },
+  {
+    id: "faq-5",
+    question: "Can I get investment advice before booking?",
+    answer: "Yes, our experts help you understand pricing, appreciation potential, project benefits, connectivity, and expected future ROI before you commit."
   }
 ];
 
@@ -768,7 +792,18 @@ export default function App() {
         onOpenSiteVisit={(prop) => setSelectedPropertyForSiteVisit(prop)}
       />
 
-      {/* Why PropertyKraft Outperforms Generic Brokers */}
+      {/* About Us & Leadership Team */}
+      <AboutSection
+        onOpenSiteVisit={(prop) => setSelectedPropertyForSiteVisit(prop)}
+      />
+
+      {/* Complete Real Estate Solutions & Services */}
+      <ServicesSection
+        onOpenSiteVisit={(prop) => setSelectedPropertyForSiteVisit(prop)}
+        onSelectCategory={(cat) => setActiveCategory(cat)}
+      />
+
+      {/* Why PropertyKraft & Luxury Residence Comparison */}
       <CompetitorAdvantage
         onOpenSiteVisit={(prop) => setSelectedPropertyForSiteVisit(prop)}
       />

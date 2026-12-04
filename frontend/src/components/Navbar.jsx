@@ -188,12 +188,46 @@ export default function Navbar({
             {/* Desktop Navigation Links (>= 992px) */}
             <nav className="d-none d-lg-flex align-items-center gap-4">
               <button 
+                onClick={() => scrollToSection("about-section")}
+                style={{
+                  background: "none",
+                  border: "none",
+                  color: "#334155",
+                  fontSize: "0.9rem",
+                  fontWeight: 600,
+                  cursor: "pointer",
+                  transition: "color 0.2s"
+                }}
+                onMouseEnter={(e) => e.currentTarget.style.color = "var(--gold-primary)"}
+                onMouseLeave={(e) => e.currentTarget.style.color = "#334155"}
+              >
+                About Us
+              </button>
+
+              <button 
+                onClick={() => scrollToSection("services-section")}
+                style={{
+                  background: "none",
+                  border: "none",
+                  color: "#334155",
+                  fontSize: "0.9rem",
+                  fontWeight: 600,
+                  cursor: "pointer",
+                  transition: "color 0.2s"
+                }}
+                onMouseEnter={(e) => e.currentTarget.style.color = "var(--gold-primary)"}
+                onMouseLeave={(e) => e.currentTarget.style.color = "#334155"}
+              >
+                Services
+              </button>
+
+              <button 
                 onClick={() => scrollToSection("properties-section")}
                 style={{
                   background: "none",
                   border: "none",
                   color: "#334155",
-                  fontSize: "0.92rem",
+                  fontSize: "0.9rem",
                   fontWeight: 600,
                   cursor: "pointer",
                   transition: "color 0.2s"
@@ -201,24 +235,7 @@ export default function Navbar({
                 onMouseEnter={(e) => e.currentTarget.style.color = "var(--gold-primary)"}
                 onMouseLeave={(e) => e.currentTarget.style.color = "#334155"}
               >
-                Explore Properties
-              </button>
-
-              <button 
-                onClick={() => scrollToSection("categories-section")}
-                style={{
-                  background: "none",
-                  border: "none",
-                  color: "#334155",
-                  fontSize: "0.92rem",
-                  fontWeight: 600,
-                  cursor: "pointer",
-                  transition: "color 0.2s"
-                }}
-                onMouseEnter={(e) => e.currentTarget.style.color = "var(--gold-primary)"}
-                onMouseLeave={(e) => e.currentTarget.style.color = "#334155"}
-              >
-                Segments
+                Projects
               </button>
 
               <button 
@@ -227,19 +244,19 @@ export default function Navbar({
                   background: "none",
                   border: "none",
                   color: "#334155",
-                  fontSize: "0.92rem",
+                  fontSize: "0.9rem",
                   fontWeight: 600,
                   cursor: "pointer",
                   display: "inline-flex",
                   alignItems: "center",
-                  gap: "0.4rem",
+                  gap: "0.35rem",
                   transition: "color 0.2s"
                 }}
                 onMouseEnter={(e) => e.currentTarget.style.color = "var(--gold-primary)"}
                 onMouseLeave={(e) => e.currentTarget.style.color = "#334155"}
               >
                 <Calculator size={15} color="var(--gold-primary)" />
-                EMI & ROI Calculator
+                EMI & ROI
               </button>
 
               <button 
@@ -248,7 +265,7 @@ export default function Navbar({
                   background: "none",
                   border: "none",
                   color: "#334155",
-                  fontSize: "0.92rem",
+                  fontSize: "0.9rem",
                   fontWeight: 600,
                   cursor: "pointer",
                   transition: "color 0.2s"
@@ -256,24 +273,7 @@ export default function Navbar({
                 onMouseEnter={(e) => e.currentTarget.style.color = "var(--gold-primary)"}
                 onMouseLeave={(e) => e.currentTarget.style.color = "#334155"}
               >
-                Township Insights
-              </button>
-
-              <button 
-                onClick={() => scrollToSection("why-us-section")}
-                style={{
-                  background: "none",
-                  border: "none",
-                  color: "#334155",
-                  fontSize: "0.92rem",
-                  fontWeight: 600,
-                  cursor: "pointer",
-                  transition: "color 0.2s"
-                }}
-                onMouseEnter={(e) => e.currentTarget.style.color = "var(--gold-primary)"}
-                onMouseLeave={(e) => e.currentTarget.style.color = "#334155"}
-              >
-                Why Us
+                Wave City
               </button>
             </nav>
 
@@ -395,6 +395,46 @@ export default function Navbar({
             gap: "0.5rem"
           }}>
             <button 
+              onClick={() => scrollToSection("about-section")}
+              style={{
+                background: "none",
+                border: "none",
+                textAlign: "left",
+                color: "#1E293B",
+                fontSize: "0.95rem",
+                fontWeight: 600,
+                padding: "0.6rem 0",
+                display: "flex",
+                justifyContent: "space-between",
+                alignItems: "center",
+                cursor: "pointer"
+              }}
+            >
+              <span>About Us & Leadership Team</span>
+              <ChevronRight size={18} color="var(--gold-primary)" />
+            </button>
+
+            <button 
+              onClick={() => scrollToSection("services-section")}
+              style={{
+                background: "none",
+                border: "none",
+                textAlign: "left",
+                color: "#1E293B",
+                fontSize: "0.95rem",
+                fontWeight: 600,
+                padding: "0.6rem 0",
+                display: "flex",
+                justifyContent: "space-between",
+                alignItems: "center",
+                cursor: "pointer"
+              }}
+            >
+              <span>Our Services (Buy, Sell, Bank Loan, Interiors)</span>
+              <ChevronRight size={18} color="var(--gold-primary)" />
+            </button>
+
+            <button 
               onClick={() => scrollToSection("properties-section")}
               style={{
                 background: "none",
@@ -410,7 +450,7 @@ export default function Navbar({
                 cursor: "pointer"
               }}
             >
-              <span>Explore All Properties</span>
+              <span>Explore All Projects</span>
               <ChevronRight size={18} color="var(--gold-primary)" />
             </button>
 
