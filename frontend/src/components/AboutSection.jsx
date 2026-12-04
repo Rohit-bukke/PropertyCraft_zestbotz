@@ -16,20 +16,23 @@ export default function AboutSection({ onOpenSiteVisit }) {
     {
       name: "Yashu Gaur",
       initials: "YG",
-      role: "Founder & Principal Advisor",
-      bio: "Ex-Educationist and former English Trainer with extensive knowledge of Wave City's real estate market. A proud resident since 2018, dedicated to providing transparent property guidance."
+      image: "/images/team/yashu-gaur.jpg",
+      role: "Founder",
+      bio: "Ex-Educationist and former English Trainer with extensive knowledge of Wave City's real estate market. A resident since 2018, dedicated to providing transparent property guidance."
     },
     {
       name: "Nitya Gupta",
       initials: "NG",
+      image: "/images/team/nitya-gupta.jpg",
       role: "Customer Relationship Executive",
-      bio: "Psychology (Honours) graduate bringing a people-first approach, helping clients clearly understand their needs and ensuring a smooth, stress-free property buying experience."
+      bio: "Psychology (Honours) graduate bringing a people-first approach, helping clients understand their needs and ensuring a smooth property buying experience."
     },
     {
       name: "Jaitavya Gupta",
       initials: "JG",
+      image: "/images/team/jaitavya-gupta.jpg",
       role: "Legal & Documentation Support",
-      bio: "Assisting clients with legal awareness, RERA & title documentation guidance, and ensuring complete transparency throughout every property transaction."
+      bio: "Law student assisting clients with legal awareness, documentation guidance, and ensuring transparency throughout every property transaction."
     }
   ];
 
@@ -204,44 +207,55 @@ export default function AboutSection({ onOpenSiteVisit }) {
             {teamMembers.map((member) => (
               <div key={member.name} className="col-12 col-md-4">
                 <div style={{
-                  backgroundColor: "#F8FAFC",
+                  backgroundColor: "#FFFFFF",
                   border: "1px solid #E2E8F0",
-                  borderRadius: "var(--radius-lg)",
-                  padding: "1.5rem",
+                  borderRadius: "var(--radius-xl)",
+                  overflow: "hidden",
                   height: "100%",
                   display: "flex",
                   flexDirection: "column",
-                  gap: "0.85rem"
-                }}>
-                  <div className="d-flex align-items-center gap-3">
-                    <div style={{
-                      width: "48px",
-                      height: "48px",
-                      borderRadius: "12px",
-                      background: "var(--gold-gradient)",
-                      color: "#FFFFFF",
-                      display: "flex",
-                      alignItems: "center",
-                      justifyContent: "center",
-                      fontWeight: 800,
-                      fontSize: "1.05rem",
-                      flexShrink: 0,
-                      boxShadow: "0 2px 8px rgba(197, 154, 39, 0.25)"
-                    }}>
-                      {member.initials}
-                    </div>
-                    <div>
-                      <div style={{ fontWeight: 700, color: "#0F172A", fontSize: "1.05rem" }}>
-                        {member.name}
-                      </div>
-                      <div style={{ fontSize: "0.78rem", color: "var(--gold-primary)", fontWeight: 700 }}>
-                        {member.role}
-                      </div>
-                    </div>
+                  boxShadow: "var(--shadow-sm)",
+                  transition: "transform 0.25s ease, box-shadow 0.25s ease"
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.transform = "translateY(-4px)";
+                  e.currentTarget.style.boxShadow = "var(--shadow-md)";
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.transform = "translateY(0)";
+                  e.currentTarget.style.boxShadow = "var(--shadow-sm)";
+                }}
+                >
+                  <div style={{
+                    width: "100%",
+                    height: "280px",
+                    backgroundColor: "#F8FAFC",
+                    overflow: "hidden",
+                    borderBottom: "1px solid #E2E8F0"
+                  }}>
+                    <img
+                      src={member.image}
+                      alt={member.name}
+                      style={{
+                        width: "100%",
+                        height: "100%",
+                        objectFit: "cover",
+                        objectPosition: "top center",
+                        display: "block"
+                      }}
+                    />
                   </div>
-                  <p style={{ fontSize: "0.86rem", color: "#475569", lineHeight: 1.6, margin: 0 }}>
-                    {member.bio}
-                  </p>
+                  <div style={{ padding: "1.35rem", flex: 1, display: "flex", flexDirection: "column" }}>
+                    <div style={{ fontWeight: 800, color: "#0F172A", fontSize: "1.12rem", marginBottom: "0.2rem" }}>
+                      {member.name}
+                    </div>
+                    <div style={{ fontSize: "0.8rem", color: "var(--gold-primary)", fontWeight: 700, marginBottom: "0.65rem" }}>
+                      {member.role}
+                    </div>
+                    <p style={{ fontSize: "0.86rem", color: "#475569", lineHeight: 1.6, margin: 0 }}>
+                      {member.bio}
+                    </p>
+                  </div>
                 </div>
               </div>
             ))}
